@@ -1,4 +1,6 @@
-
+SRA - Short Read Archive   
+See the link below: how to get FASTQ from the short reads:   
+https://www.frontiersin.org/articles/10.3389/fmicb.2016.00269/full   
 
 Some Read Data   
 http://www.ebi.ac.uk/ena/browse/read-download    
